@@ -10,7 +10,7 @@ import Projects from "./components/Projects.jsx";
 import Contact from "./components/Contact.jsx";
 import { Footer } from "./components/Shared.jsx";
 
-const LOADING_SECONDS = 12 *60 *60;
+const LOADING_SECONDS = 1;
 
 function App() {
   const [theme, setTheme] = useState(() => {
