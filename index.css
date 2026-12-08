@@ -1,0 +1,40 @@
+ *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      overflow:hidden;
+      background:linear-gradient(135deg,#1F331F,#0f1a0f,#1C2E1C);
+      color:white;
+      position:relative;
+    }
+    .container{
+      position:relative;
+      text-align:center;
+      z-index:2;
+      padding:40px;
+      border:1px solid rgba(255,255,255,0.1);
+      background:rgba(255,255,255,0.05);
+      backdrop-filter:blur(10px);
+      border-radius:20px;
+      box-shadow:0 0 30px rgba(0,0,0,0.3);
+    }
+
+    h1{
+      font-size:4rem;
+      margin-bottom:15px;
+      animation:fadeUp 1s ease;
+    }
+
+    p{
+      font-size:1.3rem;
+      letter-spacing:3px;
+      opacity:0.8;
+      animation:fadeUp 1.5s ease;
+    }
