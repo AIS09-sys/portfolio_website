@@ -13,7 +13,7 @@ function Home() {
     <section id="home" className="hero">
       <p className="eyebrow">BIT student · KIST College, Nepal</p>
       <h1>
-        Hey, I'm <span className="wavy">AIS</span>.
+        Hey, I'm <span className="wavy">AlS</span>.
       </h1>
       <p className="tagline">Building my way through technology, one step at a time.</p>
       <p className="typing">{typed}<span className="cursor">|</span></p>
