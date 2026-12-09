@@ -24,7 +24,7 @@ function About() {
         <div className="about-grid">
           <Glass className="pad">
             <h3 className="card-title">Who am I?</h3>
-            <p className="hello">Hey! I'm <strong>AIS</strong>.</p>
+            <p className="hello">Hey! I'm <strong>ALISH</strong>.</p>
             <p>I'm a BIT student at KIST College, Nepal, curious about how technology works behind the scenes.</p>
             <p>Right now, I'm learning <strong>React</strong>. I'm still at the beginning, and this is where I'll keep track of what I learn and build.</p>
           </Glass>
